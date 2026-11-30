@@ -1,7 +1,7 @@
 {
   "devDependencies": {
     "@types/bootstrap": "5.2.11",
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.4.5",
     "git-format-staged": "^4.0.2",
     "husky": "^9.1.7"
   },
