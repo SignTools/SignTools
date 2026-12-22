@@ -1,5 +1,5 @@
 # Web UI files are platform-independent, so build them once on the build platform.
-FROM --platform=$BUILDPLATFORM oven/bun:1.4.4-alpine@sha256:4cf82f5686b196504fe119db3fcd9185b191f82ece82c40680e597228ec6070a AS web
+FROM --platform=$BUILDPLATFORM oven/bun:1.5.0-alpine@sha256:7e147893b5d516a55e86dddb9e2613c9ff255533f43d88ae870f5fc86e897645 AS web
 
 WORKDIR /src
 COPY package.json bun.lock bunfig.toml ./
